@@ -1,6 +1,6 @@
 "use client";
 
-import { type FormEvent, useActionState, useEffect, useRef, useState } from "react";
+import { type ChangeEvent, useActionState, useEffect, useRef, useState } from "react";
 import { sendContact } from "@/app/actions/contact";
 import { PrivacyLink } from "@/components/privacy/PrivacyLink";
 import { Field } from "@/components/ui/form/Field";
@@ -65,7 +65,7 @@ export function ContactForm() {
       ? `${formatCount(messageLength)} / ${formatCount(contactLimits.message)} ${counterUnit}`
       : undefined;
 
-  const handleChange = (event: FormEvent<HTMLFormElement>) => {
+  const handleChange = (event: ChangeEvent<HTMLFormElement>) => {
     const control = event.target;
     if (!(control instanceof HTMLInputElement || control instanceof HTMLTextAreaElement)) return;
     const field = control.name as ContactField;
