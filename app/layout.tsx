@@ -1,9 +1,11 @@
 import type { Metadata, Viewport } from "next";
 import { Lato } from "next/font/google";
+import { ConsentManager } from "@/components/consent/ConsentManager";
 import { Footer } from "@/components/layout/Footer";
 import { Header } from "@/components/layout/Header";
 import { SkipLink } from "@/components/layout/SkipLink";
 import { site } from "@/content/site";
+import { configuredGoogleAdsId } from "@/lib/consent/googleAds";
 import { openGraph, siteUrl } from "@/lib/seo";
 import "./globals.css";
 
@@ -42,6 +44,7 @@ export const viewport: Viewport = {
 };
 
 export default function RootLayout({ children, modal }: LayoutProps<"/">) {
+  const googleAdsId = configuredGoogleAdsId();
   return (
     <html lang="fr-CA" className={`${lato.variable} ${latoItalic.variable}`} data-scroll-behavior="smooth">
       <body>
@@ -52,6 +55,7 @@ export default function RootLayout({ children, modal }: LayoutProps<"/">) {
         </main>
         <Footer />
         {modal}
+        {googleAdsId && <ConsentManager adsId={googleAdsId} />}
       </body>
     </html>
   );

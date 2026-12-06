@@ -5,6 +5,7 @@ import { sendContact } from "@/app/actions/contact";
 import { PrivacyLink } from "@/components/privacy/PrivacyLink";
 import { Field } from "@/components/ui/form/Field";
 import { site } from "@/content/site";
+import { configuredConversionLabel, configuredGoogleAdsId, trackContactConversion } from "@/lib/consent/googleAds";
 import { type ContactField, contactLimits } from "@/lib/contact/fields";
 import { type ContactState, honeypotField, initialContactState, startedAtField } from "@/lib/contact/state";
 import { SubmitButton } from "./SubmitButton";
@@ -38,6 +39,12 @@ export function ContactForm() {
 
   useEffect(() => {
     if (state.status !== "idle") announcementRef.current?.focus();
+  }, [state]);
+
+  useEffect(() => {
+    if (state.status === "success") {
+      trackContactConversion(window, configuredGoogleAdsId() ?? undefined, configuredConversionLabel());
+    }
   }, [state]);
 
   if (state.status === "success") {

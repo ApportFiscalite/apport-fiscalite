@@ -1,7 +1,10 @@
 import { LogoHorizontal } from "@/components/brand/LogoHorizontal";
+import { ConsentSettingsLink } from "@/components/consent/ConsentSettingsLink";
 import { PrivacyLink } from "@/components/privacy/PrivacyLink";
 import { Container } from "@/components/ui/Container";
+import { consentContent } from "@/content/consent";
 import { site } from "@/content/site";
+import { configuredGoogleAdsId } from "@/lib/consent/googleAds";
 import { CopyrightYear } from "./CopyrightYear";
 import { HomeLink } from "./HomeLink";
 
@@ -23,6 +26,13 @@ export function Footer() {
               {site.footer.privacy.label}
             </PrivacyLink>
           </p>
+          {configuredGoogleAdsId() && (
+            <p>
+              <ConsentSettingsLink className="underline-grow focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-chair">
+                {consentContent.manageLabel}
+              </ConsentSettingsLink>
+            </p>
+          )}
           <p>
             {site.footer.copyright}{" "}<CopyrightYear />
           </p>

@@ -550,3 +550,50 @@
   block-size: auto;
   animation-name: privacy-title-close-to;
 }
+
+#cc-main {
+  --cc-font-family: var(--font-sans);
+  --cc-z-index: 65;
+  --cc-modal-border-radius: var(--radius-card);
+  --cc-btn-border-radius: var(--radius-pill);
+  --cc-bg: var(--color-foret);
+  --cc-primary-color: var(--color-chair);
+  --cc-secondary-color: var(--color-gris);
+  --cc-link-color: var(--color-chair);
+  --cc-btn-primary-bg: var(--color-chair);
+  --cc-btn-primary-color: var(--color-foret);
+  --cc-btn-primary-border-color: var(--color-chair);
+  --cc-btn-primary-hover-bg: var(--color-gris);
+  --cc-btn-primary-hover-color: var(--color-foret);
+  --cc-btn-primary-hover-border-color: var(--color-gris);
+  --cc-btn-secondary-bg: var(--color-chair);
+  --cc-btn-secondary-color: var(--color-foret);
+  --cc-btn-secondary-border-color: var(--color-chair);
+  --cc-btn-secondary-hover-bg: var(--color-gris);
+  --cc-btn-secondary-hover-color: var(--color-foret);
+  --cc-btn-secondary-hover-border-color: var(--color-gris);
+  --cc-separator-border-color: var(--color-sapin);
+  --cc-toggle-on-bg: var(--color-sarcelle);
+  --cc-toggle-on-knob-bg: var(--color-chair);
+  --cc-toggle-off-bg: var(--color-gris);
+  --cc-toggle-off-knob-bg: var(--color-foret);
+  --cc-toggle-enabled-icon-color: var(--color-sarcelle);
+  --cc-toggle-disabled-icon-color: var(--color-gris);
+  --cc-toggle-readonly-bg: var(--color-sapin);
+  --cc-toggle-readonly-knob-bg: var(--color-chair);
+  --cc-toggle-readonly-knob-icon-color: var(--color-sapin);
+  --cc-section-category-border: var(--color-sapin);
+  --cc-cookie-category-block-bg: color-mix(in srgb, var(--color-sapin) 35%, var(--color-foret));
+  --cc-cookie-category-block-border: var(--color-sapin);
+  --cc-cookie-category-block-hover-bg: color-mix(in srgb, var(--color-sapin) 55%, var(--color-foret));
+  --cc-cookie-category-block-hover-border: var(--color-sarcelle);
+  --cc-cookie-category-expanded-block-bg: color-mix(in srgb, var(--color-sapin) 20%, var(--color-foret));
+  --cc-cookie-category-expanded-block-hover-bg: color-mix(in srgb, var(--color-sapin) 35%, var(--color-foret));
+  --cc-footer-bg: color-mix(in srgb, var(--color-sapin) 25%, var(--color-foret));
+  --cc-footer-color: var(--color-gris);
+  --cc-footer-border-color: var(--color-sapin);
+  --cc-overlay-bg: color-mix(in srgb, var(--color-foret) 60%, transparent);
+  --cc-webkit-scrollbar-bg: var(--color-sapin);
+  --cc-webkit-scrollbar-hover-bg: var(--color-sarcelle);
+  color-scheme: dark;
+}
